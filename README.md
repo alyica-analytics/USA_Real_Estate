@@ -2,6 +2,10 @@
 This project uses machine learning regression techniques to predict residential listing prices using property characteristics and geographic information. The analysis explores which factors contribute most to housing value and compares traditional linear modeling with a nonlinear machine learning approach. 
 ## Project Overview
 This project analyzes real estate listing data to determine whether a home's listing price can be predicted based on its physical characteristics and geographic location. The goal of this analysis was to build predictive models that estimate listing prices while identifying the factors that contribute most to housing value. 
+## Interactive Dashboard
+An interactive dashboard exploring U.S. real estate data to examine housing prices, property characteristics, and market trends.
+
+[View the USA Real Estate Analysis Dashboard on Tableau Public](https://public.tableau.com/views/USARealEstateAnalysis_17911118754590/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 ## Business Question
 **Can a home's listing price be accurately predicted using its physical characteristics and geographic location?**
 ## Dataset
